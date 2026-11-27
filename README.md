@@ -22,7 +22,7 @@ daniel@t480s:~$ neofetch
               `"""
 ```
 
-I'm a computer science student at [FRI UNIZA](https://www.fri.uniza.sk/), and I help with IT and radio tech at student organization [RádioX](https://www.radiox.sk/). I've been learning Linux and networking since 2021. I run Debian on my ThinkPad and a Proxmox homelab with AdGuard Home, Twingate, TrueNAS and a security lab. Right now I'm learning Java.
+I'm a computer science student at [FRI UNIZA](https://www.fri.uniza.sk/), and I help with IT and radio tech at student organization [RádioX](https://www.radiox.sk/). I've been learning Linux and networking since 2021. I run Debian on my ThinkPad and instead of a hypervisor with many virtual machines i run single server that runs everything as Podman containers plus a few host services. Learn more on [my website](https://danielmolda.isroot.in/it-projects).
 
 ## Stack
 
